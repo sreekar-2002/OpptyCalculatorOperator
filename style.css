@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Left Panel */
+.topics {
+    width: 25%;
+    background: #1e293b;
+    padding: 20px;
+}
+
+.topics h2 {
+    margin-bottom: 20px;
+}
+
+.topics button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    background: #334155;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.topics button:hover {
+    background: #475569;
+}
+
+/* Right Panel */
+.content {
+    width: 75%;
+    padding: 30px;
+}
+
+/* Topic Content */
+#topicContent {
+    margin-bottom: 30px;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Calculator */
+.calculator-box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 70%;
+    padding: 10px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #22c55e;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}

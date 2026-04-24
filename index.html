@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Operators Learning + Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE (Topics) -->
+    <div class="topics">
+        <h2>📘 Topics</h2>
+
+        <button onclick="showTopic('arithmetic')">Arithmetic</button>
+        <button onclick="showTopic('comparison')">Comparison</button>
+        <button onclick="showTopic('logical')">Logical</button>
+        <button onclick="showTopic('expression')">Expressions</button>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="content">
+
+        <!-- Topic Content -->
+        <div id="topicContent">
+            <h2>Welcome 👋</h2>
+            <p>Select a topic to learn and try examples.</p>
+        </div>
+
+        <!-- Calculator -->
+        <div class="calculator-box">
+            <h3>🧮 Try Here</h3>
+            <input type="text" id="inputExp" placeholder="Enter expression">
+            <button onclick="calculate()">Calculate</button>
+            <p id="result">Result: </p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
